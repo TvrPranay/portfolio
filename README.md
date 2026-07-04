@@ -106,8 +106,3 @@ Typical deployment options:
 
 ---
 
-## 🧾 License
-
-Add your license (e.g. MIT) by creating a `LICENSE` file. If you don’t want one, remove this section.
-
-
