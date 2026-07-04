@@ -1,83 +1,113 @@
 # Portfolio
 
-A modern web portfolio built with **Vite + React + TypeScript**.
+Personal portfolio website built with **Vite + React + TypeScript**.
 
-## Features
+> Designed for performance, maintainability, and an eye-catching UI.
 
-- Component-based UI (React)
-- TypeScript for safer development
-- Styled with Tailwind (and/or project styles)
+---
 
-## Tech Stack
+## 🚀 Highlights
 
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS (via `@tailwindcss/vite`)
-- Router/Framework libraries:
+- **Modern React stack** with TypeScript
+- **Fast dev workflow** powered by Vite
+- **Component-based architecture**
+- **Accessible UI primitives** (Radix-based)
+- **Beautiful visuals** (canvas/3D components included)
+
+---
+
+## 🧰 Tech Stack
+
+- **React** 19
+- **TypeScript**
+- **Vite**
+- **Tailwind CSS** (via `@tailwindcss/vite`)
+- **TanStack** tooling:
   - `@tanstack/react-router`
   - `@tanstack/react-query`
   - `@tanstack/react-start`
+- UI/UX libraries:
+  - Radix UI components
+  - Framer Motion
+  - Three.js (`three`, `@react-three/fiber`, `@react-three/drei`)
 
-## Development
+---
 
-### Install dependencies
+## 📦 Project Setup
 
-If you use **npm**:
+### 1) Install dependencies
+
+Using **npm**:
 
 ```bash
 npm install
 ```
 
-If you use **bun** (optional, since `bun.lock`/`bunfig.toml` exist):
+Using **bun** (optional, if you prefer bun):
 
 ```bash
 bun install
 ```
 
-### Run dev server
+### 2) Start development server
 
 ```bash
 npm run dev
 ```
 
-### Build
+### 3) Build for production
 
 ```bash
 npm run build
 ```
 
-### Preview production build
+### 4) Preview the production build locally
 
 ```bash
 npm run preview
 ```
 
-### Lint
+### 5) Lint and format
 
 ```bash
 npm run lint
-```
-
-### Format
-
-```bash
 npm run format
 ```
 
-## Project Structure
+---
 
-- `src/` — application source
+## 🗂️ Code Organization
+
+- `src/` — application source code
 - `src/routes/` — route definitions
 - `src/components/` — reusable UI components
 - `src/styles.css` — global styles
-- `public/` — static assets
+- `public/` — static assets (icons, images, etc.)
 
-## Deployment
+---
 
-Push this repo to GitHub and deploy using your preferred host (Vercel/Netlify/Fly.io/etc.).
+## 🔌 Deployment
 
-## License
+This project is production-ready after `npm run build`.
 
-Add your license here (e.g., MIT). If you don’t have one yet, remove this section.
+Typical deployment options:
+- **Vercel** / **Netlify**
+- any Node-capable platform that supports static site builds
+
+---
+
+## 📝 Scripts
+
+- `dev` — `vite dev`
+- `build` — `vite build`
+- `preview` — `vite preview`
+- `lint` — `eslint .`
+- `format` — `prettier --write .`
+
+---
+
+## 🧾 License
+
+Add your license (e.g. MIT) by creating a `LICENSE` file. If you don’t want one, remove this section.
+
 
